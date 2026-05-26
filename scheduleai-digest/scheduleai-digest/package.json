@@ -1,0 +1,14 @@
+{
+  "name": "scheduleai-daily-digest",
+  "version": "1.0.0",
+  "description": "ScheduleAI daily Slack digest — posts at 6:30am Eastern every day",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --test"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "node-fetch": "^2.7.0"
+  }
+}
